@@ -1,5 +1,5 @@
 ## List of 3 ideas:
-**1.Movie Networking **
+****1.Movie Networking****
  
 Problem Statement: Discovering new movies can be a pain. What if there was a social network that could help give users recommendations on what movies to watch based on movies that user has watched, movies that friends of the user has watched, movies of other genres if the user wishes to see something new, and also find movies if that have a certain actor.
 Target Audience: We aim to target people who enjoy movies in general, from the occasionally movie watcher to those who go to midnight openings. 
